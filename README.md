@@ -1,9 +1,8 @@
 **Hi there, my name is ines**  
 
- Computer Science student L3
- Interested in **Web development, ai and cybersecurity**  
-I'm currently looking to learn, build, and collaborate on interesting projects, while gaining more hands-on experience and growing as a developer.
-Always open to new projects, collaborations, and opportunities.
+ Computer Science student L3. 
+ Interested in **Web and game development, ai and cybersecurity**.
+ Always eager to learn and build interesting projects. 
 
 
 ## 🌐 Socials:
