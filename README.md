@@ -1,10 +1,10 @@
-**Hi there, my name is ines**  👋
+**Hi there, my name is ines**  
 
-**About me:**  
-💻 Computer Science student L3 at blida university
-🔐 Interested in **Web development, ai and cybersecurity**  
-🌱 I'm currently looking to learn, build, and collaborate on interesting projects, while gaining more hands-on experience and growing as a developer.
+ Computer Science student L3
+ Interested in **Web development, ai and cybersecurity**  
+I'm currently looking to learn, build, and collaborate on interesting projects, while gaining more hands-on experience and growing as a developer.
 Always open to new projects, collaborations, and opportunities.
+
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:temziines23@gmail.com) 
