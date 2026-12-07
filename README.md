@@ -1,7 +1,7 @@
 **Hi there, my name is ines**  
 
  Computer Science student L3. 
- Interested in **Web and game development, ai and cybersecurity**.
+ Interested in **Web and game development, ai and cybersecurity**.                                                                                                              
  Always eager to learn and build interesting projects. 
 
 
